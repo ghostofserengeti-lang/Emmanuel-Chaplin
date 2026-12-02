@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Emmanuel Chaplin — Kenyan academy footballer and striker. Player profile, playing style and career ambitions.">
+  <meta name="theme-color" content="#10131c">
+  <title>Emmanuel Chaplin | Football Player Profile</title>
+  <style>
+    :root {
+      --bg: #10131c;
+      --panel: #191e2a;
+      --panel2: #202737;
+      --text: #f5f7fb;
+      --muted: #aeb8c9;
+      --red: #e3344e;
+      --gold: #f3c969;
+      --line: rgba(255,255,255,.11);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 5; backdrop-filter: blur(14px);
+      background: rgba(16,19,28,.88); border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 900; letter-spacing: .08em; }
+    .brand span { color: var(--red); }
+    .navlinks { display: flex; gap: 22px; color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: white; }
+    .hero { padding: 76px 0 54px; }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 36px; align-items: center; }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: .18em; font-size: .76rem; font-weight: 800; }
+    h1 { font-size: clamp(2.7rem, 7vw, 5.6rem); line-height: .98; letter-spacing: -.055em; margin: 16px 0; }
+    h1 span { color: var(--red); }
+    .role { font-size: 1.1rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .intro { color: var(--muted); max-width: 590px; font-size: 1.05rem; }
+    .pills { display: flex; flex-wrap: wrap; gap: 9px; margin: 24px 0; }
+    .pill { border: 1px solid var(--line); border-radius: 99px; padding: 7px 13px; color: #dce3ef; font-size: .86rem; }
+    .cta { display: inline-block; margin-top: 10px; background: var(--red); color: white; padding: 12px 18px; border-radius: 10px; font-weight: 800; }
+    .shirt-card {
+      min-height: 390px; border-radius: 24px; position: relative; overflow: hidden;
+      background: radial-gradient(circle at 50% 28%, #923044 0, #531e30 38%, #202536 76%);
+      border: 1px solid var(--line); display: grid; place-items: center;
+    }
+    .shirt {
+      width: 210px; height: 250px; position: relative; filter: drop-shadow(0 24px 24px rgba(0,0,0,.35));
+      background: linear-gradient(135deg, #f04a5d, #a8102d 70%);
+      clip-path: polygon(22% 0, 39% 8%, 61% 8%, 78% 0, 100% 19%, 85% 43%, 75% 35%, 75% 100%, 25% 100%, 25% 35%, 15% 43%, 0 19%);
+    }
+    .shirt:before { content: ""; position: absolute; inset: 0 47% 0 47%; background: rgba(255,255,255,.12); }
+    .shirt-number { position: absolute; top: 95px; left: 0; right: 0; text-align: center; font-size: 5.5rem; line-height: 1; font-weight: 950; color: white; text-shadow: 0 4px 0 rgba(0,0,0,.18); }
+    .shirt-name { position: absolute; top: 70px; left: 0; right: 0; text-align: center; font-size: .72rem; letter-spacing: .08em; font-weight: 900; color: white; }
+    .shirt-caption { position: absolute; bottom: 20px; color: #f8dce1; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
+    section { padding: 42px 0; }
+    .section-title { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 20px; letter-spacing: -.03em; }
+    .section-title:after { content: ""; display: block; width: 48px; height: 4px; margin-top: 10px; border-radius: 5px; background: var(--red); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+    .label { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 800; }
+    .value { font-size: 1.22rem; font-weight: 850; margin-top: 5px; }
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .stat strong { display: block; font-size: 2.3rem; line-height: 1.1; color: var(--gold); }
+    .stat span { color: var(--muted); font-size: .9rem; }
+    .note { color: var(--muted); font-size: .83rem; margin-top: 14px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    ul { padding-left: 20px; color: #dce3ef; }
+    li { margin: 8px 0; }
+    .quote { border-left: 3px solid var(--red); padding: 5px 0 5px 18px; color: #dce3ef; font-size: 1.08rem; }
+    footer { border-top: 1px solid var(--line); margin-top: 35px; padding: 28px 0 40px; color: var(--muted); font-size: .86rem; }
+    .foot-row { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+    @media (max-width: 760px) {
+      .hero-grid, .two-col { grid-template-columns: 1fr; }
+      .shirt-card { min-height: 300px; }
+      .cards { grid-template-columns: 1fr 1fr; }
+      .navlinks { gap: 12px; font-size: .8rem; }
+    }
+    @media (max-width: 480px) {
+      .wrap { width: min(100% - 28px, 1080px); }
+      .navlinks a:nth-child(2) { display: none; }
+      .cards, .stats { grid-template-columns: 1fr 1fr; }
+      .hero { padding-top: 48px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#top">EC<span>.</span>15</a>
+        <div class="navlinks">
+          <a href="#profile">Profile</a>
+          <a href="#stats">Statistics</a>
+          <a href="#style">Playing style</a>
+          <a href="#journey">Journey</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">Kenyan footballer · Player profile</div>
+          <h1>EMMANUEL<br><span>CHAPLIN</span></h1>
+          <div class="role">Striker · No. 15</div>
+          <p class="intro">An academy footballer from Kenya focused on developing as a forward, improving every day and working towards the highest level of the game.</p>
+          <div class="pills">
+            <span class="pill">🇰🇪 Kenya</span>
+            <span class="pill">FC SWAGGER Academy*</span>
+            <span class="pill">U15 / U17</span>
+            <span class="pill">Right & left foot</span>
+          </div>
+          <a class="cta" href="#profile">Explore player profile ↓</a>
+        </div>
+        <div class="shirt-card" aria-label="Illustration of a red number 15 football shirt">
+          <div class="shirt">
+            <div class="shirt-name">CHAPLIN</div>
+            <div class="shirt-number">15</div>
+          </div>
+          <div class="shirt-caption">The journey starts here</div>
+        </div>
+      </div>
+    </div>
+
+    <section id="profile">
+      <div class="wrap">
+        <h2 class="section-title">Player information</h2>
+        <div class="cards">
+          <div class="card"><div class="label">Full name</div><div class="value">Emmanuel Chaplin</div></div>
+          <div class="card"><div class="label">Nationality</div><div class="value">Kenyan 🇰🇪</div></div>
+          <div class="card"><div class="label">Position</div><div class="value">Striker / Centre Forward</div></div>
+          <div class="card"><div class="label">Squad number</div><div class="value">15</div></div>
+          <div class="card"><div class="label">Academy</div><div class="value">FC SWAGGER Academy*</div></div>
+          <div class="card"><div class="label">Age categories</div><div class="value">U15 and U17</div></div>
+        </div>
+        <p class="note">*Academy affiliation is included as supplied by the player. Confirm permission with the academy before publishing this page publicly or using its logo.</p>
+      </div>
+    </section>
+
+    <section id="stats">
+      <div class="wrap">
+        <h2 class="section-title">Career snapshot</h2>
+        <div class="stats">
+          <div class="card stat"><strong>97</strong><span>Goals reported by the player since the start of 2026</span></div>
+          <div class="card stat"><strong>2</strong><span>Age categories played: U15 and U17</span></div>
+        </div>
+        <p class="note">The goal figure is player-reported and includes different types of games. It is not presented as an independently verified official competition total. Match-by-match records can be added as they are confirmed.</p>
+      </div>
+    </section>
+
+    <section id="style">
+      <div class="wrap">
+        <h2 class="section-title">Playing style</h2>
+        <div class="two-col">
+          <div class="card">
+            <div class="label">On the pitch</div>
+            <ul>
+              <li>Forward who likes attacking crosses</li>
+              <li>Enjoys volleys and one-touch finishing</li>
+              <li>Powerful shooting, especially with the right foot</li>
+              <li>Developing confidence in one-versus-one situations</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="label">Development focus</div>
+            <ul>
+              <li>Improve one-versus-one confidence</li>
+              <li>Keep sharpening finishing with both feet</li>
+              <li>Develop movement and timing in the box</li>
+              <li>Build consistency through training and match experience</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey">
+      <div class="wrap">
+        <h2 class="section-title">The journey</h2>
+        <div class="card">
+          <p class="quote">“The goal is to keep improving, earn opportunities through hard work and compete at the highest level of football.”</p>
+          <p><strong>Long-term ambition:</strong> Become a professional footballer and work towards playing in the Premier League or for Bayern Munich.</p>
+          <p class="note">This is an independent player profile, not an official club, academy, league or scouting endorsement.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-row">
+      <div><strong>EMMANUEL CHAPLIN · 15</strong><br>Player profile · Kenya</div>
+      <div>Personal profile draft · Last updated December 2026</div>
+    </div>
+  </footer>
+</body>
+</html>
